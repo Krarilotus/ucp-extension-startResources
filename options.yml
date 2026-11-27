@@ -5,6 +5,7 @@ options:
   display: Group
   text: Crusader Lords
   category:
+  - Start resources
   - Start troops
   table:
     rowHeader: Troop
@@ -513,6 +514,7 @@ options:
   display: Group
   text: Arabian Lords
   category:
+  - Start resources
   - Start troops
   table:
     rowHeader: Troop
