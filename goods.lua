@@ -77,11 +77,11 @@ local StartGoodsMarshal = {}
 local function bindGoods()
   if addr_StartGoods then return true end
   -- The game copies 25 goods from its 100-byte mode rows.
-  local site, reason = core.AOBScanUnique(
+  local ok, site = pcall(core.AOBScan,
     "8D B1 ? ? ? ? B9 19 00 00 00 BF ? ? ? ? F3 A5 89 15 ? ? ? ?")
-  local address = site and core.readInteger(site + 2) + 100
+  local address = ok and core.readInteger(site + 2) + 100
   if not address or not core.matchesAOB("00 00 00 00 00 00 00 00 64 00 00 00 00 00 00 00 32 00 00 00", address) then
-    log(ERROR, "Start Resources goods are off: " .. (reason or "unexpected goods table layout"))
+    log(ERROR, "Start Resources goods are off: " .. (ok and "unexpected goods table layout" or "not found"))
     return false
   end
   vanillaStartGoods = core.readBytes(address, StartGoods_size)
@@ -111,12 +111,12 @@ local StartGoldMarshal = {}
 local function bindGold()
   if addr_StartGold then return true end
   -- The paired loads use an eight-byte row for human and computer gold.
-  local site, reason = core.AOBScanUnique(
+  local ok, site = pcall(core.AOBScan,
     "8B 04 D5 ? ? ? ? EB 20 39 3C 9D ? ? ? ? 74 20 A1 ? ? ? ? 8B 15 ? ? ? ? 8D 14 82 03 D0 8B 04 D5 ? ? ? ? 0F AF C1")
-  local address = site and core.readInteger(site + 3) + 48
+  local address = ok and core.readInteger(site + 3) + 48
   if not address or core.readInteger(site + 37) ~= address - 44
     or not core.matchesAOB("40 1F 00 00 D0 07 00 00 A0 0F 00 00 D0 07 00 00", address) then
-    log(ERROR, "Start Resources gold is off: " .. (reason or "unexpected gold table layout"))
+    log(ERROR, "Start Resources gold is off: " .. (ok and "unexpected gold table layout" or "not found"))
     return false
   end
   for mode, modeIndex in pairs(GAME_MODE_INDEX) do

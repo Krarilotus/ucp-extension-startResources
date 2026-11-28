@@ -55,9 +55,9 @@ end
 
 local function bindTroops()
   if ptrStartTroopsArray then return true end
-  local site, reason = core.AOBScanUnique("8D BF ? ? ? ? C7 44 24 1C 14")
-  if not site then
-    log(ERROR, "Start Resources troops are off: " .. reason)
+  local ok, site = pcall(core.AOBScan, "8D BF ? ? ? ? C7 44 24 1C 14")
+  if not ok then
+    log(ERROR, "Start Resources troops are off: not found")
     return false
   end
   local address = core.readInteger(site + 2) + 0x140
