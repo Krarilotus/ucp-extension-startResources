@@ -28,8 +28,8 @@ ui.advantage: Előny
 ui.human: Ember
 ui.ai: MI
 ui.major-human-advantage: Nagy emberi előny
-ui.human-has-gold: Az embernek van aranya
-ui.computer-has-gold: A gépnek van aranya
+ui.human-has-gold: Ember aranya
+ui.computer-has-gold: Gép aranya
 ui.minor-human-advantage: Kis emberi előny
 ui.no-advantage: Nincs előny
 ui.minor-computer-advantage: Kis gépi előny

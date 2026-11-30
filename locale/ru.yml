@@ -2,13 +2,13 @@ ui.crusader-lords: Лорды-крестоносцы
 ui.start-troops: Начальные войска
 ui.troop: Воин
 ui.normal-game: Обычная игра
-ui.crusader-game: Крестоносец
-ui.deathmatch-game: Бой насмерть
-ui.european-archer: Европейский лучник
+ui.crusader-game: Крестовый поход
+ui.deathmatch-game: Смертельная схватка
+ui.european-archer: Лучник
 ui.crossbowman: Арбалетчик
 ui.spearman: Копейщик
-ui.pikeman: Пикинёр
-ui.maceman: Булавоносец
+ui.pikeman: Пикинер
+ui.maceman: Пехотинец
 ui.swordsman: Мечник
 ui.knight: Рыцарь
 ui.engineer: Инженер
@@ -20,7 +20,7 @@ ui.assassin: Ассасин
 ui.horsearcher: Конный лучник
 ui.arabian-swordsman: Арабский мечник
 ui.firethrower: Огнеметатель
-ui.fire-ballista: Огненная баллиста
+ui.fire-ballista: Огневая баллиста
 ui.arabian-lords: Арабские лорды
 ui.start-resources: Начальные ресурсы
 ui.start-gold: Начальное золото
@@ -28,8 +28,8 @@ ui.advantage: Преимущество
 ui.human: Человек
 ui.ai: ИИ
 ui.major-human-advantage: Большое преимущество человека
-ui.human-has-gold: У человека есть золото
-ui.computer-has-gold: У компьютера есть золото
+ui.human-has-gold: Золото человека
+ui.computer-has-gold: Золото компьютера
 ui.minor-human-advantage: Малое преимущество человека
 ui.no-advantage: Без преимущества
 ui.minor-computer-advantage: Малое преимущество компьютера
@@ -41,13 +41,13 @@ ui.wood: Дерево
 ui.hop: Хмель
 ui.stone: Камень
 ui.iron: Железо
-ui.pitch: Смола
+ui.pitch: Нефть
 ui.wheat: Пшеница
 ui.bread: Хлеб
 ui.cheese: Сыр
 ui.meat: Мясо
 ui.fruit: Фрукты
-ui.beer: Пиво
+ui.beer: Эль
 ui.flour: Мука
 ui.bows: Луки
 ui.crossbows: Арбалеты
@@ -55,5 +55,5 @@ ui.spears: Копья
 ui.pikes: Пики
 ui.maces: Булавы
 ui.swords: Мечи
-ui.leather-armor: Кожаные доспехи
-ui.metal-armor: Металлические доспехи
+ui.leather-armor: Кожаная броня
+ui.metal-armor: Металлическая броня

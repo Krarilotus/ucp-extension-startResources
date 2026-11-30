@@ -8,7 +8,7 @@ ui.european-archer: 欧洲弓箭手
 ui.crossbowman: 弩手
 ui.spearman: 长矛兵
 ui.pikeman: 长枪兵
-ui.maceman: 链锤兵
+ui.maceman: 锤兵
 ui.swordsman: 剑士
 ui.knight: 骑士
 ui.engineer: 工程师
@@ -28,8 +28,8 @@ ui.advantage: 优势
 ui.human: 玩家
 ui.ai: AI
 ui.major-human-advantage: 玩家大幅优势
-ui.human-has-gold: 玩家有金币
-ui.computer-has-gold: 电脑有金币
+ui.human-has-gold: 玩家金币
+ui.computer-has-gold: 电脑金币
 ui.minor-human-advantage: 玩家小幅优势
 ui.no-advantage: 无优势
 ui.minor-computer-advantage: 电脑小幅优势
@@ -53,7 +53,7 @@ ui.bows: 弓
 ui.crossbows: 弩
 ui.spears: 长矛
 ui.pikes: 长枪
-ui.maces: 链锤
+ui.maces: 锤
 ui.swords: 剑
 ui.leather-armor: 皮甲
 ui.metal-armor: 金属盔甲

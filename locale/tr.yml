@@ -28,8 +28,8 @@ ui.advantage: Avantaj
 ui.human: İnsan
 ui.ai: Yapay zekâ
 ui.major-human-advantage: Büyük insan avantajı
-ui.human-has-gold: İnsanın altını var
-ui.computer-has-gold: Bilgisayarın altını var
+ui.human-has-gold: İnsanın altını
+ui.computer-has-gold: Bilgisayarın altını
 ui.minor-human-advantage: Küçük insan avantajı
 ui.no-advantage: Avantaj yok
 ui.minor-computer-advantage: Küçük bilgisayar avantajı

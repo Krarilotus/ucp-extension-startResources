@@ -28,8 +28,8 @@ ui.advantage: برتری
 ui.human: انسان
 ui.ai: هوش مصنوعی
 ui.major-human-advantage: برتری زیاد انسان
-ui.human-has-gold: انسان طلا دارد
-ui.computer-has-gold: رایانه طلا دارد
+ui.human-has-gold: طلای انسان
+ui.computer-has-gold: طلای رایانه
 ui.minor-human-advantage: برتری کم انسان
 ui.no-advantage: بدون برتری
 ui.minor-computer-advantage: برتری کم رایانه

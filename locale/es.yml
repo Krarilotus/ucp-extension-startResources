@@ -28,8 +28,8 @@ ui.advantage: Ventaja
 ui.human: Humano
 ui.ai: IA
 ui.major-human-advantage: Gran ventaja humana
-ui.human-has-gold: El humano tiene oro
-ui.computer-has-gold: El ordenador tiene oro
+ui.human-has-gold: Oro del humano
+ui.computer-has-gold: Oro del ordenador
 ui.minor-human-advantage: Pequeña ventaja humana
 ui.no-advantage: Sin ventaja
 ui.minor-computer-advantage: Pequeña ventaja del ordenador
